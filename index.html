@@ -16,6 +16,7 @@
       .entry li { margin-bottom:4px; line-height:1.45; }
       .meta { color:#666; }
       .when { color:#666; white-space:nowrap; }
+      .thumb { display:block; width:160px; height:110px; object-fit:contain; box-sizing:border-box; padding:4px; border:1px solid #e5e5e5; border-radius:4px; background:#fff; }
       .list td { padding:5px 16px; vertical-align:top; line-height:1.45; }
       .list td.when { width:110px; }
     </style>
@@ -139,23 +140,9 @@
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
-            <tr onmouseout="molef_stop()" onmouseover="molef_start()">
+            <tr>
               <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="one">
-                  <div class="two" id='molef_image'>
-                    <img src='images/molef.png' width=100% alt="MoLEF">
-                  </div>
-                  <img src='images/molef.png' width=100% alt="MoLEF">
-                </div>
-                <script type="text/javascript">
-                  function molef_start() {
-                    document.getElementById('molef_image').style.opacity = "1";
-                  }
-                  function molef_stop() {
-                    document.getElementById('molef_image').style.opacity = "0";
-                  }
-                  molef_stop()
-                </script>
+                <img src="images/molef.png" class="thumb" alt="figure">
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
                 <a href="https://proceedings.mlr.press/v238/chae24a/chae24a.pdf">
@@ -187,7 +174,7 @@
 
             <tr>
               <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/kg_parsing.jpg" width="160" alt="figure" style="border:1px solid #eee;">
+                <img src="images/kg_parsing.jpg" class="thumb" alt="figure">
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
                 <span class="papertitle">Multi-stage Parsing Framework via Domain-Specific Knowledge Graph Modeling</span>
@@ -203,7 +190,7 @@
 
             <tr>
               <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/transfer_learning.jpg" width="160" alt="figure" style="border:1px solid #eee;">
+                <img src="images/transfer_learning.jpg" class="thumb" alt="figure">
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
                 <a href="https://www.mdpi.com/2076-3417/13/15/8671"><span class="papertitle">An Investigation of Transfer Learning Approaches to Overcome Limited Labeled Data in Medical Image Analysis</span></a>
@@ -218,7 +205,7 @@
 
             <tr>
               <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/uncertainty_vqa.jpg" width="160" alt="figure" style="border:1px solid #eee;">
+                <img src="images/uncertainty_vqa.jpg" class="thumb" alt="figure">
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2207.13242"><span class="papertitle">Uncertainty-based Visual Question Answering: Estimating Semantic Inconsistency between Image and Knowledge Base</span></a>
@@ -233,7 +220,7 @@
 
             <tr>
               <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/commonsense_mrc.jpg" width="160" alt="figure" style="border:1px solid #eee;">
+                <img src="images/commonsense_mrc.jpg" class="thumb" alt="figure">
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
                 <a href="https://doi.org/10.5626/JOK.2023.50.5.376"><span class="papertitle">Type-specific Multi-head Shared-Encoder Model for Commonsense Machine Reading Comprehension</span></a>
@@ -250,7 +237,7 @@
 
             <tr>
               <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/pressure_ulcer.jpg" width="160" alt="figure" style="border:1px solid #eee;">
+                <img src="images/pressure_ulcer.jpg" class="thumb" alt="figure">
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2101.09433"><span class="papertitle">A Pressure Ulcer Care System for Remote Medical Assistance: Residual U-Net with an Attention Model Based for Wound Area Segmentation</span></a>
